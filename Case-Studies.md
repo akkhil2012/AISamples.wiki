@@ -107,3 +107,9 @@ Dataset drift detector with automatic retraining triggers
 Python notebook AI reviewer with code-risk scoring
 
 Multilingual search engine with embedding-based indexing
+
+
+======
+
+1. why google came in payments as gogole pay
+2. line extension vs brand extension
