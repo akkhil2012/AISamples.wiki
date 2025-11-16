@@ -113,3 +113,4 @@ Multilingual search engine with embedding-based indexing
 
 1. why google came in payments as gogole pay
 2. line extension vs brand extension
+3. why whatsApp payment didn't excel as gPay?
