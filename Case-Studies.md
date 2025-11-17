@@ -114,3 +114,12 @@ Multilingual search engine with embedding-based indexing
 1. why google came in payments as gogole pay
 2. line extension vs brand extension
 3. why whatsApp payment didn't excel as gPay?
+
+
+======
+Template:
+1. ask assumptions: existing product or new product
+2. User persona
+3. goal we want to achiebe
+4. geography , customer pain point
+5. what matrix to follow to analysis the sussceess matrix
